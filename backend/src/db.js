@@ -8,4 +8,5 @@ module.exports = mysql.createPool({
   database: process.env.DB_NAME,
   waitForConnections: true,
   connectionLimit: 10,
+  dateStrings: true, // <-- returns DATE as "2026-12-10"
 });
